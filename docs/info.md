@@ -115,10 +115,10 @@ Sample the outputs once, late in the same period: at 10 MHz, about 84 ns
 after the rising edge. Do not sample at the rising edge itself. Run the
 project at 10 MHz.
 
-The external timing is modelled, not measured. The tile's internal logic
+The external timing is modeled, not measured. The tile's internal logic
 meets static timing for 50 MHz at the tile pins in three process corners.
 The path through the chip pads and the Tiny Tapeout multiplexer was then
-modelled at 10 MHz under these assumptions:
+modeled at 10 MHz under these assumptions:
 - The chip adds at most 5.0 ns from pad to tile and 12.5 ns from tile to
   pad. These are the delay budgets in the published IHP27a full-chip
   constraints; that the built chip meets them is not published.
