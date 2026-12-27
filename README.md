@@ -21,6 +21,8 @@ rendered from the final GDS with KLayout. Metal1 is blue, Metal2 magenta,
 Metal3 teal and Metal4 amber. The wide amber column pairs are the Metal4
 power stripes, and the short stubs along the top edge are the tile pins.
 </sub></p>
+<p align="center"><b><a href="https://27perryc.github.io/ttihp27a-noc-router/">Open the interactive 3D GDS viewer</a></b><br>
+<sub>Built by this repository's GitHub Actions <code>gds</code> workflow from the same sources.</sub></p>
 
 | Implementation highlights | |
 | --- | --- |
@@ -204,9 +206,9 @@ contacts and vias.
 | Tiny Tapeout precheck, including the KLayout SG13CMOS5L DRC | advisory run, pass | pass, 10 of 10 checks |
 
 The precheck that runs in GitHub Actions is the authoritative one for Tiny
-Tapeout. The `viewer` job of the same workflow publishes to GitHub Pages.
-Pages is not enabled for this repository yet, so that job is expected to
-fail.
+Tapeout. The `viewer` job of the same workflow publishes the layout to
+GitHub Pages as the
+[interactive GDS viewer](https://27perryc.github.io/ttihp27a-noc-router/).
 
 <details>
 <summary><b>Power distribution network</b></summary>
