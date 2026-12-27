@@ -8,9 +8,22 @@ LibreLane flow. Each input has a depth-2 FIFO and each output a depth-2
 stage with round-robin arbitration. All transfers use ready/valid
 handshakes with backpressure.
 
-**Status:** implemented and checked with simulation, formal proofs, static
-timing and physical verification. The design has not been submitted or
-fabricated. Every result below is a tool result, not a silicon measurement.
+## Project status
+
+Submitted to the Tiny Tapeout IHP27a shuttle on December 26, 2026.
+Fabrication and silicon validation are pending. Every result in this README
+comes from simulation, formal proofs, static timing or physical
+verification. None is a silicon measurement.
+
+| Stage | Status (December 26, 2026) |
+| --- | --- |
+| Submission | Tiny Tapeout project 8011, submitted commit [`f342977`](https://github.com/27PerryC/ttihp27a-noc-router/commit/f342977969cd94c76683fd11a23380dbfb19139a) |
+| Shuttle integration | [Official shuttle pull request #154](https://github.com/TinyTapeout/tinytapeout-ihp-27a/pull/154): both integration checks passed, including all 10 prechecks; the pull request is open and not yet merged |
+| Fabrication | Pending; the shuttle closes on March 8, 2027 |
+| Silicon validation | Pending; no chips yet |
+| Layout | [Interactive 3D GDS viewer](https://27perryc.github.io/ttihp27a-noc-router/) |
+
+Commits after `f342977` change documentation only.
 
 <p align="center">
   <a href="images/01_full_chip.png"><img src="images/01_full_chip.png" width="750" alt="Routed layout of the router tile"></a>
@@ -34,7 +47,7 @@ power stripes, and the short stubs along the top edge are the tile pins.
 | Hold WNS | +0.115 ns (fast corner), TNS 0 |
 | Estimated power | 1.82 mW at 50 MHz (typical corner, vectorless activity) |
 | DRC / LVS | 0 errors / 0 errors |
-| Tiny Tapeout precheck | pass, 10 of 10 checks (GitHub Actions) |
+| Tiny Tapeout precheck | pass, 10 of 10 checks (GitHub Actions and the shuttle pull request) |
 
 ## Architecture and interface
 
@@ -206,7 +219,8 @@ contacts and vias.
 | Tiny Tapeout precheck, including the KLayout SG13CMOS5L DRC | advisory run, pass | pass, 10 of 10 checks |
 
 The precheck that runs in GitHub Actions is the authoritative one for Tiny
-Tapeout. The `viewer` job of the same workflow publishes the layout to
+Tapeout, and it passed again, 10 of 10, in the shuttle pull request. The
+`viewer` job of the same workflow publishes the layout to
 GitHub Pages as the
 [interactive GDS viewer](https://27perryc.github.io/ttihp27a-noc-router/).
 
